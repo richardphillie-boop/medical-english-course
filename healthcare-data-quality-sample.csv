@@ -1,0 +1,9 @@
+record_id,department,identity_status,required_document,signature_status,encounter_link
+DQ-001,Primary care,Verified,Present,Signed,Consistent
+DQ-002,Outpatient imaging,Verified,Missing,Not available,Consistent
+DQ-003,Urgent care,Pending verification,Present,Signed,Consistent
+DQ-004,Primary care,Verified,Present,Signed,Possible duplicate
+DQ-005,Specialty clinic,Verified,Present,Signed,Consistent
+DQ-006,Outpatient imaging,Verified,Present,Unsigned,Consistent
+DQ-007,Specialty clinic,Verified,Present,Signed,Encounter mismatch
+DQ-008,Urgent care,Verified,Present,Signed,Consistent
