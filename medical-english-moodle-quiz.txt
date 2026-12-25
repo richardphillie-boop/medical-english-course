@@ -1,0 +1,30 @@
+::01 - Vocabulary::Which phrase explicitly attributes information to the patient? {
+~Temperature measured at 37.6°C.#“Patient reports” identifies the source of the symptom. A measurement or provider assessment has a different source.
+=Patient reports a sore throat.#“Patient reports” identifies the source of the symptom. A measurement or provider assessment has a different source.
+~Provider documents pharyngitis.#“Patient reports” identifies the source of the symptom. A measurement or provider assessment has a different source.
+~Follow-up instruction recorded.#“Patient reports” identifies the source of the symptom. A measurement or provider assessment has a different source.
+}
+
+::02 - Chart structure::In a SOAP note, where should a measured temperature be recorded? {
+~Plan#Objective is used for measured or observed findings in this example.
+~Subjective#Objective is used for measured or observed findings in this example.
+~Assessment#Objective is used for measured or observed findings in this example.
+=Objective#Objective is used for measured or observed findings in this example.
+}
+
+::03 - ICD-10 label matching::The clinician documents “acute pharyngitis, unspecified.” Using this WHO ICD-10 training lookup, which label matches the documented wording? {
+~J02.0 — Streptococcal pharyngitis#J02.9 matches the explicitly documented diagnosis. Do not add a more specific diagnosis or infer an organism.
+=J02.9 — Acute pharyngitis, unspecified#J02.9 matches the explicitly documented diagnosis. Do not add a more specific diagnosis or infer an organism.
+~J03.9 — Acute tonsillitis, unspecified#J02.9 matches the explicitly documented diagnosis. Do not add a more specific diagnosis or infer an organism.
+~None; the symptom alone determines the diagnosis#J02.9 matches the explicitly documented diagnosis. Do not add a more specific diagnosis or infer an organism.
+}
+
+::04 - Clarification::A fictional chart says only “sore throat.” No clinician diagnosis is recorded. What is the best communication action? {
+~Replace it with a confirmed diagnosis of streptococcal pharyngitis.#Preserve the source and level of certainty. Authorized staff follow local clarification and coding policies.
+~Add a diagnosis from a similar patient’s record.#Preserve the source and level of certainty. Authorized staff follow local clarification and coding policies.
+=Document the reported symptom accurately and seek appropriate clarification if needed.#Preserve the source and level of certainty. Authorized staff follow local clarification and coding policies.
+~Leave the source of the information unspecified.#Preserve the source and level of certainty. Authorized staff follow local clarification and coding policies.
+}
+
+::05 - Charting production::Fictional case B\: A patient says, “I have had a headache for three days.” A staff member measures temperature at 37.1°C. No diagnosis or plan is documented. Write a two-field S/O chart entry; do not add a diagnosis or plan. {}
+
