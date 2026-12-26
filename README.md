@@ -9,3 +9,8 @@ An independent educational portfolio workbook designed for introductory medical-
 An illustrative, editable planning workbook for checking education credentials, apostilles, language-teaching eligibility, employer sponsorship, and local work-permit requirements. It separates reported document readiness from confirmed legal eligibility and includes government references checked December 25, 2026. For educational and reference purposes only, not legal or immigration advice. Rules and document acceptance may vary; verify each requirement with the sponsoring employer and competent authority before applying or working.
 
 [Download the readiness matrix](https://richardphillie-boop.github.io/medical-english-course/Z_Visa_and_Credential_Readiness_Matrix.xlsx)
+
+
+## Busegin — Small-business web development
+
+[Visit Busegin](https://www.busegin.com/): a live independent website-design and digital branding venture launched in 2026 with responsive concepts, service packaging, and inquiry workflows. Demonstration sites ([barber](https://www.busegin.com/demos/barber), [cleaning](https://www.busegin.com/demos/clean), [auto detailing](https://www.busegin.com/demos/auto)) are fictional design examples rather than client engagements. No client history, revenue or guaranteed delivery timeline is claimed.
