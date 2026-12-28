@@ -16,9 +16,9 @@ An independent educational portfolio workbook designed for introductory medical-
 
 ## Z-Visa & Credential Readiness Matrix
 
-An illustrative, editable planning workbook for checking education credentials, apostilles, language-teaching eligibility, employer sponsorship, and local work-permit requirements. It separates reported document readiness from confirmed legal eligibility and includes government references checked December 25, 2026. For educational and reference purposes only, not legal or immigration advice. Rules and document acceptance may vary; verify each requirement with the sponsoring employer and competent authority before applying or working.
+An illustrative, editable planning workbook for checking education credentials, apostilles, language-teaching eligibility, employer sponsorship, and local work-permit requirements. All example statuses and dates are fictional; no actual applicant or credential status is represented. It includes a government reference register with the prior review date of December 25, 2026. For educational and reference purposes only, not legal or immigration advice. Rules and document acceptance may vary; verify each requirement with the sponsoring employer and competent authority before applying or working.
 
-[Download the readiness matrix](https://richardphillie-boop.github.io/medical-english-course/Z_Visa_and_Credential_Readiness_Matrix.xlsx)
+[Download the fictional readiness matrix](https://richardphillie-boop.github.io/medical-english-course/Z_Visa_and_Credential_Readiness_FICTIONAL.xlsx)
 
 
 ## Busegin — Small-business web development
